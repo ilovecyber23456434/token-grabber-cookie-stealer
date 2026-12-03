@@ -1,0 +1,28 @@
+{
+  "output_dir": "output",
+  "write_json": true,
+  "write_dump": true,
+  "print_tokens": true,
+  "print_cookie_sample": 20,
+  "quiet": false,
+  "verbose": false,
+  "abe_timeout_seconds": 25,
+  "browser_start_timeout_seconds": 3,
+  "http_timeout_seconds": 15,
+  "discord": {
+    "enabled": true
+  },
+  "cookies": {
+    "enabled": true,
+    "browsers": [
+      "Chrome",
+      "Edge",
+      "Brave",
+      "Vivaldi",
+      "Opera",
+      "Opera GX",
+      "Firefox",
+      "LibreWolf"
+    ]
+  }
+}
